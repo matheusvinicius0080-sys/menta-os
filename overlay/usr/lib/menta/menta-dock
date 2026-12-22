@@ -1,0 +1,17 @@
+#!/bin/sh
+# Aplica o visual do dock (uma vez por usuário) e inicia o Plank.
+P=net.launchpad.plank.dock.settings:/net/launchpad/plank/docks/dock1/
+if [ ! -e "$HOME/.config/menta/dock-ok" ]; then
+  gsettings set $P theme 'Menta'
+  gsettings set $P icon-size 52
+  gsettings set $P zoom-enabled true
+  gsettings set $P zoom-percent 130
+  gsettings set $P hide-mode 'intelligent'
+  gsettings set $P position 'bottom'
+  gsettings set $P alignment 'center'
+  gsettings set $P show-dock-item false
+  ITEMS=$(cd "$HOME/.config/plank/dock1/launchers" 2>/dev/null && ls *.dockitem | sort | sed "s/.*/'&'/" | paste -sd, -)
+  [ -n "$ITEMS" ] && gsettings set $P dock-items "[$ITEMS]"
+  mkdir -p "$HOME/.config/menta" && touch "$HOME/.config/menta/dock-ok"
+fi
+exec plank

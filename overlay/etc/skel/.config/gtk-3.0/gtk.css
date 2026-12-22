@@ -1,0 +1,6 @@
+/* Ajustes do Menta OS: cantos mais redondos, no espírito do celular */
+window.csd, window.csd decoration { border-radius: 14px; }
+headerbar { min-height: 46px; }
+button { border-radius: 10px; }
+entry { border-radius: 10px; }
+popover > contents, popover.background { border-radius: 14px; }

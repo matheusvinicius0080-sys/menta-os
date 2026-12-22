@@ -1,0 +1,5 @@
+[Desktop Entry]
+# Só no modo ao vivo: o instalador apaga este arquivo, então o sistema instalado bloqueia a tela normalmente
+Type=Application
+Name=Light Locker
+Hidden=true

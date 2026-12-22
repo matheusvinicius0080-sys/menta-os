@@ -1,0 +1,4 @@
+# O NetworkManager cuida de todas as redes (cabo e Wi-Fi)
+network:
+  version: 2
+  renderer: NetworkManager

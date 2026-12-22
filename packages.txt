@@ -1,0 +1,95 @@
+# Pacotes do Menta OS (um por linha; linhas com # são ignoradas)
+# Foco em leveza: Xfce (a edição leve do Linux Mint) e apps que não ficam
+# rodando em segundo plano.
+
+# --- base e boot ao vivo ---
+linux-generic
+casper
+discover
+laptop-detect
+os-prober
+grub-pc-bin
+grub-efi-amd64-bin
+grub-efi-amd64-signed
+shim-signed
+efibootmgr
+sudo
+locales
+language-pack-pt
+language-pack-gnome-pt
+keyboard-configuration
+console-setup
+network-manager
+network-manager-gnome
+wpasupplicant
+pipewire-audio
+wireplumber
+pavucontrol
+bluez
+blueman
+policykit-1
+policykit-1-gnome
+dbus-x11
+xorg
+xserver-xorg-video-all
+xserver-xorg-input-all
+plymouth
+plymouth-theme-spinner
+
+# --- área de trabalho (Xfce) ---
+xfce4-session
+xfwm4
+xfce4-panel
+xfdesktop4
+xfce4-settings
+xfconf
+xfce4-notifyd
+xfce4-power-manager
+xfce4-pulseaudio-plugin
+xfce4-whiskermenu-plugin
+thunar
+thunar-archive-plugin
+thunar-volman
+gvfs-backends
+lightdm
+slick-greeter
+light-locker
+plank
+xdg-user-dirs
+xdg-utils
+
+# --- visual ---
+orchis-gtk-theme
+papirus-icon-theme
+fonts-inter
+fonts-noto-core
+fonts-noto-color-emoji
+dmz-cursor-theme
+
+# --- aplicativos leves ---
+xfce4-terminal
+mousepad
+galculator
+xfce4-taskmanager
+xfce4-screenshooter
+ristretto
+atril
+xarchiver
+epiphany-browser
+gnome-disk-utility
+synaptic
+
+# --- programas do Windows (.exe) ---
+wine
+wine64
+wine32:i386
+
+# --- instalador (removido depois de instalar) ---
+calamares
+squashfs-tools
+rsync
+dosfstools
+btrfs-progs
+xfsprogs
+qml-module-qtquick2
+qml-module-qtquick-window2

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Menta Web
+Comment=A versão web do Menta OS, para testar no navegador
+Exec=epiphany-browser --application-mode --profile=/tmp/menta-web file:///usr/share/menta/web/index.html
+Icon=applications-internet
+Categories=Utility;

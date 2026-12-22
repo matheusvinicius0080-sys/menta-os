@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Instalar o Menta OS
+Comment=Instala o Menta OS neste computador
+Exec=sh -c "sudo -E calamares"
+Icon=system-software-install
+Categories=System;

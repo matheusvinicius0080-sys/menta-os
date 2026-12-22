@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Dock do Menta
+Exec=/usr/lib/menta/menta-dock
+X-GNOME-Autostart-enabled=true
+NoDisplay=true
