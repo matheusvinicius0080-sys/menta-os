@@ -29,7 +29,7 @@ testar ao vivo pelo pendrive e instalar no computador.
 
 ## Baixar a ISO pronta
 
-A ISO (1,7 GB) está na pasta [`iso/`](iso/), dividida em 21 partes de até 90 MB, porque o
+A ISO (1,7 GB) está na pasta [`iso/`](iso/), dividida em 20 partes de até 90 MB, porque o
 GitHub não aceita arquivos maiores que 100 MB.
 
 1. Na página do repositório, clique em **Code › Download ZIP** e extraia o arquivo
